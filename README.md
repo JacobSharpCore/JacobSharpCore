@@ -1,16 +1,18 @@
-## Hi there 👋
+# Greetings, I'm JacobSharpCore 🍕
 
-<!--
-**JacobSharpCore/JacobSharpCore** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database engineer who is into drones
 
-Here are some ideas to get you started:
+> Sup! Exploring AI/ML | C++ | blogging 🛠️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- JavaScript & Node.js, Ruby, Python & Flask, Kotlin & Android, C
+- Never far from tea
+- Always up for a good book recommendation
+- 📍 Based in Maribor Slovenia
+- 🎯 Interested in open source and side projects
+- 🔭 Currently building an open-source library
+- Native Indonesian, conversational Japanese
+- open source
+- side projects
+- CSS
+
+_Thanks for stopping by!_
